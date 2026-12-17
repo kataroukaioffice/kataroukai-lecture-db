@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T09:23:06.138Z",
+  "updatedAt": "2026-12-17T01:39:34.229Z",
   "source": {
     "spreadsheetId": "1O121_9rzHGKGg9a_zuvp4Vuv6IcilQlk6yyx3_UP_VI",
     "gid": "622302178",
     "url": "https://docs.google.com/spreadsheets/d/1O121_9rzHGKGg9a_zuvp4Vuv6IcilQlk6yyx3_UP_VI/edit?gid=622302178"
   },
-  "totalInSheet": 421,
-  "publishedCount": 158,
-  "speakerCount": 19,
+  "totalInSheet": 422,
+  "publishedCount": 159,
+  "speakerCount": 20,
   "nameMergeGroups": 14,
   "genres": [
     {
@@ -53,14 +53,14 @@
   ],
   "genreCounts": {
     "medical-safety": 15,
-    "qa-qc": 21,
+    "qa-qc": 22,
     "treatment-planning": 44,
     "equipment-physics": 31,
     "igrt": 21,
     "workflow": 26,
-    "ai-digital": 19,
+    "ai-digital": 20,
     "disaster-bcp": 9,
-    "research-education": 54,
+    "research-education": 55,
     "patient-care": 7
   },
   "activityTypes": [
@@ -154,6 +154,24 @@
       "location": "神戸国際会議場",
       "notes": "JSRT近畿支部 研究教育委員の事業の一つである「Rising star計画」での講演。学生や新人に向けて、研究の楽しさを伝える。",
       "genres": [
+        "research-education"
+      ]
+    },
+    {
+      "id": "4cb7a1081dd4",
+      "timestamp": "2026/12/17 9:53:44",
+      "name": "若林和樹",
+      "category": "かたろう会関連事業",
+      "activityType": "かたろう会関連事業",
+      "title": "USBが壊れたあの日〜非エンジニア技師、AIで品質管理システムを作る〜",
+      "eventName": "第 1 回近畿放射線医療技術合同学術大会 (Kinki RadiCon2026)",
+      "date": "2026/10/31",
+      "dateIso": "2026-10-31",
+      "location": "神戸",
+      "notes": "研究会コラボ企画（放射線治療かたろう会プレゼンツ）として、AI×放射線治療のシンポジウムが企画され、その一席を担当した。AIによるバイブコーディングでインハウスの品質管理システムを構築した内容を発表した。",
+      "genres": [
+        "qa-qc",
+        "ai-digital",
         "research-education"
       ]
     },
